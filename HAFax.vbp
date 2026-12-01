@@ -26,6 +26,7 @@ Class=cValuePairs; ..\cValuePairs.cls
 Class=cValuePair; ..\cValuePair.cls
 Class=CString; ..\CString.cls
 Module=InsKorrMod; ..\InsKorrMod.bas
+Module=Fehlerbehandlung; ..\Fehlerbehandlung.bas
 IconForm="FürIcon"
 Startup="FürIcon"
 HelpFile=""
